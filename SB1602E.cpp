@@ -1,8 +1,8 @@
 /** Text LCD module "SB1602E" class library
  *
  *  @author  Tedd OKANO & Masato YAMANISHI
- *  @version 2.0
- *  @date    20-Oct-2014
+ *  @version 2.01
+ *  @date    05-Jan-2015
  *
  *  SB1602E is an I2C based low voltage text LCD panel (based Sitronix ST7032 chip)
  *  The module by StrawberryLinux
@@ -43,6 +43,8 @@ SB1602E::~SB1602E()
     if ( NULL != i2c_p )
         delete  i2c_p;
 }
+
+#define     DEFAULT_CONTRAST    0x35
 
 void SB1602E::init( char *init_massage )
 {
